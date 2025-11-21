@@ -1,4 +1,4 @@
-material Bathymetry/MODEL_NAME
+material Bathymetry/${MODEL_NAME}
 {
     technique
     {
@@ -10,7 +10,7 @@ material Bathymetry/MODEL_NAME
 
             texture_unit
             {
-                texture ../textures/TEXTURE_NAME
+                texture ../textures/{TEXTURE_NAME}
                 scale 1 1
             }
         }

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <sdf version="1.5">
-	<model name="MODEL_NAME">
+	<model name="${MODEL_NAME}">
 		<static>true</static>
 		<pose>0 0 0 0 0 0</pose>
 		<self_collide>
@@ -10,21 +10,15 @@
 			<visual name="terrain_visual">
 				<geometry>
 					<mesh>
-						<uri>MODEL_URI</uri>
+						<uri>${MODEL_URI}</uri>
 						<scale>1 1 1</scale>
 					</mesh>
 				</geometry>
-        <material>
-          <script>
-            <uri>TEXTURE_URI/materials/scripts/texture.material</uri>
-            <name>Bathymetry/MODEL_NAME</name>
-          </script>
-        </material>
 			</visual>
 			<collision name="collision">
 				<geometry>
 					<mesh>
-						<uri>MODEL_URI</uri>
+						<uri>${MODEL_URI}</uri>
 						<scale>1 1 1</scale>
 					</mesh>
 				</geometry>
